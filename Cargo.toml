@@ -1,0 +1,35 @@
+[package]
+name = "macli"
+description = "Einfacher Matrix Client"
+authors = ["Georg Funke <georg.funke@mail.de> © 2025-26"]
+version = "1.15.10"
+publish = false
+edition = "2024"
+
+[[bin]] 
+name = "macli"
+path = "src/main.rs"
+test = false
+
+bench = false
+
+[dependencies]
+clap = { version = "4.6", features = ["derive", "cargo"] }
+tokio = { version = "1.54", features = ["rt"]}
+compile-time = "0.4"
+clap_complete = "4.6"
+colored-print = "1.0"
+jiff = "1.1"
+toml = "1.2.3"
+serde_derive = "1.0"
+serde = "1.0"
+matrix2lib = { git = "https://github.com/georgfunke/matrix2lib" }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+enum_glob_use = "deny"
+
+[lints.cargo]
+unused_dependencies = "deny"
