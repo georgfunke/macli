@@ -158,16 +158,19 @@ enum UserAction {
         level: i32,
         username: String,
     },
+    /// Verbanne den User aus dem Raum
     Ban {
         #[arg(long, default_value = "Ohne Grund")]
         grund: String,
         username: String,
     },
+    /// Hebe die Verbannung des User aus dem Raum auf
     Unban {
         #[arg(long, default_value = "Ohne Grund")]
         grund: String,
         username: String,
     },
+    /// Werfe den Nutzer aus dem Raum
     Kick {
         #[arg(long, default_value = "Ohne Grund")]
         grund: String,
